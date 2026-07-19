@@ -1,0 +1,5 @@
+TODO:
+-make it so that winrate only shows up when samplesize is significant
+-calculate winrate as teamA or teamB (tbf the replay mod already does this)
+-calculare winrate as sepcific fleet types
+-present the data in a more appealing manner (excel comes to mind)
